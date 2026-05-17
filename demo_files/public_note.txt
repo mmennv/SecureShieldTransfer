@@ -1,0 +1,2 @@
+This is a public sample file for SecureShield Transfer.
+It contains no sensitive content and should pass DLP.

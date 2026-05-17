@@ -1,0 +1,4 @@
+PyQt5>=5.15
+matplotlib>=3.8
+cryptography>=42.0
+pycryptodome>=3.20
